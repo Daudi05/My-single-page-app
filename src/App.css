@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  margin: 0;
+  padding: 30px 20px 20px;
+  box-shadow: 20px 20px 20px solid rgb(138, 101, 101);
+  display: flex;
+  width: fit-content;
+  justify-content: center;
+  align-items: center;
+
+}
+.app-layout {
+  margin-bottom: 30px;
+  color: rgb(2, 2, 2);
+}
+
+/* .card {
+  background: white;
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 20px;
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: 30px;
+} */
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: black;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 2px solid rgb(22, 20, 20);
+  border-radius: 8px;
+  color: white;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 8px 20px;
+  border: 2px solid black;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  color: black;
+}
+
+button:hover {
+  background: #eee;
+}
+
+.search {
+  margin-bottom: 20px;
+  width: 770px;
+  padding: 1.05em;
+}
+
+.project {
+  display: flex;
+  align-items: center;
+  border-top: 2px solid black;
+  padding: 15px 0;
+}
+
+.project:first-child {
+  border-top: none;
+}
+
+.delete-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  font-size: 24px;
+  margin-right: 15px;
+  background: rgb(181, 157, 157);
+  cursor: pointer;
+  padding: 2px;
+  border: none;
+}
+
+.project-card h3 {
+  margin: 0;
+}
+
+.project-card p {
+  margin: 5px 0 0;
+  color: #444;
+}
+.project-list{
+  background: white;
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 20px;
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: 30px;
+}
+.add-project{
+  background: white;
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 20px;
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: 30px;
+}
+.line{
+  font-weight: 800;
+  color: rgb(0, 0, 0);
+}
+.add-project:hover{
+  background: #eee;
+}
+.btn{
+  background: #b1a9a9;
+  border: none;
+}
